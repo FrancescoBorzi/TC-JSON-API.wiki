@@ -23,7 +23,7 @@ Given a string {name}, retrieve all creatures having the string {name} in their 
 
 It is possible to optionally pass a string {subname?} in order to further filtering the results, retrieving all creatures having {name} in their **creature_template.name** and {subname?} in their **creature_template.subname**:
 
-`/creature/template/{subname}`
+`/creature/template/{name}/{subname?}`
 
 For further informations about **creature_template** fields see [TrinityCore documentation](http://collab.kpsn.org/display/tc/creature_template).
 
