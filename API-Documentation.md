@@ -13,7 +13,20 @@ Below are listed all available resources provided by the API [routes](https://gi
 
 ## Creatures
 
-TODO
+Given the **numeric** creature_template.id {id} of a creature, retrieve all creature template fields using:
+
+`/creature/template/{id}`
+
+Given a string {name}, retrieve all creatures having the string {name} in their **creature_template.name**:
+
+`/creature/template/{name}`
+
+It is possible to optionally pass a string {subname?} in order to further filtering the results, retrieving all creatures having {name} in their **creature_template.name** and {subname?} in their **creature_template.subname**:
+
+`/creature/template/{subname}`
+
+For further informations about **creature_template** fields see [TrinityCore documentation](http://collab.kpsn.org/display/tc/creature_template).
+
 
 ## Gameobjects
 
