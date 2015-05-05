@@ -86,13 +86,15 @@ For further informations about **quest_template** fields see [TrinityCore docume
 
 ### Quest Starters
 
-You can look for quest starter relations by passing the numeric {id} of the creature (creature_template.entry):
+You can look for quest starter relations by passing the numeric {id} of the creature/gameobject (creature_template.entry or gameobject_template.entry):
 
 `/creature/queststarter/id/{id}`
+`/gameobject/queststarter/id/{id}`
 
 or by passing the numeric {id} of the quest (quest_template.id):
 
 `/creature/queststarter/quest/{id}`
+`/gameobject/queststarter/quest/{id}`
 
 ### Quest Enders
 
