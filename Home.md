@@ -104,6 +104,18 @@ or by passing the numeric {id} of the quest (quest_template.id):
 
 `/creature/questender/quest/{id}`
 
+## Vendors
+
+You can look for vendor relations by passing the {id} of the creature (creature_template.entry) and retrieving all items sold by the creature {id}:
+
+`/vendor/creature/{id}`
+
+or by passing the {id} of the item, retrieving all creatures that sold the item {id}:
+
+`/vendor/item/{id}`
+
+For further informations about **npc_vendor** fields see [TrinityCore documentation of npc_vendor table](http://collab.kpsn.org/display/tc/npc_vendor).
+
 ## Loot templates
 
 There are several types of loot templates, all of them and their fields are documented at the [TrinityCore documentation of *_loot_template tables](http://collab.kpsn.org/display/tc/loot_template).
