@@ -99,7 +99,7 @@ For further informations about **quest_template** fields see [TrinityCore docume
 
 If you want to retrieve just the Title of a quest {id}, you can use:
 
-`/quest/template/name/{id}`
+`/quest/template/title/{id}`
 
 ### Quest Starters
 
