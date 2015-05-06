@@ -167,9 +167,13 @@ Given the numeric {id} of a creature, you can retrieve the loot template of that
 
 `/loot/creature/{id}`
 
+it will give also the item name for each row.
+
 Given the numeric {id} of an item, you can retrieve all the creatures having that item in their loot template using:
 
 `/loot/creature/item/{id}`
+
+it will give also the entity name (if any) for each row (in the example the entity is creature).
 
 As said before, the syntax for all types of loot template is the same, below there are few examples to enforce this concept.
 
