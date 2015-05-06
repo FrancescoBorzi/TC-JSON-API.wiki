@@ -27,6 +27,10 @@ It is possible to optionally pass a string {subname?} in order to further filter
 
 For further informations about **creature_template** fields see [TrinityCore documentation of creature_template table](http://collab.kpsn.org/display/tc/creature_template).
 
+If you want to retrieve just the name of a creature {id}, you can use:
+
+`/creature/template/name/{id}`
+
 ### Spawns
 
 You can look for creature spawns by passing the {id} of the creature template (creature_template.entry) and retrieving all spawns of the creature {id}:
@@ -50,6 +54,10 @@ Given a string {name}, retrieve all gameobjects having the string {name} in thei
 
 For further informations about **gameobject_template** fields see [TrinityCore documentation of gameobject_template table](http://collab.kpsn.org/display/tc/gameobject_template).
 
+If you want to retrieve just the name of a gameobject {id}, you can use:
+
+`/gameobject/template/name/{id}`
+
 ### Spawns
 
 You can look for gameobject spawns by passing the {id} of the gameobject template (gameobject_template.entry) and retrieving all spawns of the gameobject {id}:
@@ -72,6 +80,10 @@ Given a string {name}, retrieve all items having the string {name} in their **it
 
 For further informations about **item_template** fields see [TrinityCore documentation of item_template table](http://collab.kpsn.org/display/tc/item_template).
 
+If you want to retrieve just the name of an item {id}, you can use:
+
+`/item/template/name/{id}`
+
 ## Quests
 ### Templates
 Given the **numeric** quest_template.id {id} of a quest, retrieve all quest template fields using:
@@ -83,6 +95,11 @@ Given a string {name}, retrieve all quests having the string {name} in their **q
 `/quest/template/{name}`
 
 For further informations about **quest_template** fields see [TrinityCore documentation of quest_template table](http://collab.kpsn.org/display/tc/quest_template).
+
+
+If you want to retrieve just the Title of a quest {id}, you can use:
+
+`/quest/template/name/{id}`
 
 ### Quest Starters
 
