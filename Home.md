@@ -115,6 +115,8 @@ or by passing the numeric {id} of the quest (quest_template.id):
 
 `/gameobject/queststarter/quest/{id}`
 
+furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creatures or gameobjects).
+
 ### Quest Enders
 
 You can look for quest ender relations by passing the numeric {id} of the creature/gameobject (creature_template.entry or gameobject_template.entry):
@@ -128,6 +130,8 @@ or by passing the numeric {id} of the quest (quest_template.id):
 `/creature/questender/quest/{id}`
 
 `/gameobject/questender/quest/{id}`
+
+furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creature or gameobject).
 
 ## Vendors
 
