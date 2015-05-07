@@ -115,7 +115,7 @@ or by passing the numeric {id} of the quest (quest_template.id):
 
 `/gameobject/queststarter/quest/{id}`
 
-furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creatures or gameobjects).
+furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creature or gameobject).
 
 ### Quest Enders
 
