@@ -1,0 +1,187 @@
+# World Database routes
+
+Here are listed all routes providing information from the [world database](http://collab.kpsn.org/display/tc/World) of TrinityCore.
+
+## Creatures
+### Templates
+Given the **numeric** creature_template.entry {id} of a creature, retrieve all creature template fields using:
+
+`/creature/template/{id}`
+
+Given a string {name}, retrieve all creatures having the string {name} in their **creature_template.name**:
+
+`/creature/template/{name}`
+
+It is possible to optionally pass a string {subname?} in order to further filtering the results, retrieving all creatures having {name} in their **creature_template.name** and {subname?} in their **creature_template.subname**:
+
+`/creature/template/{name}/{subname?}`
+
+For further informations about **creature_template** fields see [TrinityCore documentation of creature_template table](http://collab.kpsn.org/display/tc/creature_template).
+
+If you want to retrieve just the name of a creature {id}, you can use:
+
+`/creature/template/name/{id}`
+
+### Spawns
+
+You can look for creature spawns by passing the {id} of the creature template (creature_template.entry) and retrieving all spawns of the creature {id}:
+
+`/creature/spawn/id/{id}`
+
+or by passing the GUID which globally identifies each single spawn:
+
+`/creature/spawn/guid/{guid}`
+
+## Gameobjects
+
+### Templates
+Given the **numeric** gameobject_template.entry {id} of a gameobject, retrieve all gameobject template fields using:
+
+`/gameobject/template/{id}`
+
+Given a string {name}, retrieve all gameobjects having the string {name} in their **gameobject_template.name**:
+
+`/gameobject/template/{name}`
+
+For further informations about **gameobject_template** fields see [TrinityCore documentation of gameobject_template table](http://collab.kpsn.org/display/tc/gameobject_template).
+
+If you want to retrieve just the name of a gameobject {id}, you can use:
+
+`/gameobject/template/name/{id}`
+
+### Spawns
+
+You can look for gameobject spawns by passing the {id} of the gameobject template (gameobject_template.entry) and retrieving all spawns of the gameobject {id}:
+
+`/gameobject/spawn/id/{id}`
+
+or by passing the GUID which globally identifies each single spawn:
+
+`/gameobject/spawn/guid/{guid}`
+
+## Items
+### Templates
+Given the **numeric** item_template.entry {id} of an item, retrieve all item template fields using:
+
+`/item/template/{id}`
+
+Given a string {name}, retrieve all items having the string {name} in their **item_template.name**:
+
+`/item/template/{name}`
+
+For further informations about **item_template** fields see [TrinityCore documentation of item_template table](http://collab.kpsn.org/display/tc/item_template).
+
+If you want to retrieve just the name of an item {id}, you can use:
+
+`/item/template/name/{id}`
+
+## Quests
+### Templates
+Given the **numeric** quest_template.id {id} of a quest, retrieve all quest template fields using:
+
+`/quest/template/{id}`
+
+Given a string {name}, retrieve all quests having the string {name} in their **quest_template.title**:
+
+`/quest/template/{name}`
+
+For further informations about **quest_template** fields see [TrinityCore documentation of quest_template table](http://collab.kpsn.org/display/tc/quest_template).
+
+
+If you want to retrieve just the Title of a quest {id}, you can use:
+
+`/quest/template/title/{id}`
+
+### Quest Starters
+
+You can look for quest starter relations by passing the numeric {id} of the creature/gameobject (creature_template.entry or gameobject_template.entry):
+
+`/creature/queststarter/id/{id}`
+
+`/gameobject/queststarter/id/{id}`
+
+or by passing the numeric {id} of the quest (quest_template.id):
+
+`/creature/queststarter/quest/{id}`
+
+`/gameobject/queststarter/quest/{id}`
+
+furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creature or gameobject).
+
+### Quest Enders
+
+You can look for quest ender relations by passing the numeric {id} of the creature/gameobject (creature_template.entry or gameobject_template.entry):
+
+`/creature/questender/id/{id}`
+
+`/gameobject/questender/id/{id}`
+
+or by passing the numeric {id} of the quest (quest_template.id):
+
+`/creature/questender/quest/{id}`
+
+`/gameobject/questender/quest/{id}`
+
+furthermore, they will return also the names of creatures or gameobjects (when looking for quest), or quests (when looking for creature or gameobject).
+
+## Vendors
+
+You can look for vendor relations by passing the {id} of the creature (creature_template.entry) and retrieving all items sold by the creature {id}:
+
+`/vendor/creature/{id}`
+
+or by passing the {id} of the item, retrieving all creatures that sold the item {id}:
+
+`/vendor/item/{id}`
+
+For further informations about **npc_vendor** fields see [TrinityCore documentation of npc_vendor table](http://collab.kpsn.org/display/tc/npc_vendor).
+
+## Loot templates
+
+There are several types of loot templates, all of them and their fields are documented at the [TrinityCore documentation of *_loot_template tables](http://collab.kpsn.org/display/tc/loot_template).
+
+This API supports the following types of loot templates with the very same syntax:
+
+- creature
+- reference
+- gameobject
+- item
+- fishing
+- disenchant
+- prospecting
+- milling
+- pickpocketing
+- skinning
+- spell
+
+The syntax is the same for all of them, the loot template routes start with **/loot/** followed by the type of the loot template, for example **/loot/creature/...**
+
+The following examples are showed for the creature loot template, but they are valid for all types of loot templates.
+
+Given the numeric {id} of a creature, you can retrieve the loot template of that creature using:
+
+`/loot/creature/{id}`
+
+it will give also the item name for each row.
+
+Given the numeric {id} of an item, you can retrieve all the creatures having that item in their loot template using:
+
+`/loot/creature/item/{id}`
+
+it will give also the entity name (if any) for each row (in the example the entity is creature).
+
+As said before, the syntax for all types of loot template is the same, below there are few examples to enforce this concept.
+
+Retrieve the loot template of the reference {id}:
+
+`/loot/reference/{id}`
+
+Retrieve all gameobject having an item {id} in their gameobject loot template:
+
+`/loot/gameobject/item/{id}`
+
+Retrieve all fishing loot template of the fishing zone {id}:
+
+`/loot/fishing/{id}`
+
+And so on.
