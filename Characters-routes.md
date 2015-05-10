@@ -14,7 +14,7 @@ Given a string {name}, retrieve all characters having the string {name} in their
 
 `/characters/{name}`
 
-These routes will retrieve basic informations from **characters** table plus the **guild id** and the **guild name** of the character. For further informations about **character** fields see [TrinityCore documentation of characters table](http://collab.kpsn.org/display/tc/characters).
+These routes will retrieve basic informations from **characters** table plus the **guild id** and the **guild name** of the character. For further informations about **character** fields see [TrinityCore documentation of characters table](http://collab.kpsn.org/pages/viewpage.action?pageId=330915).
 
 ### Online characters
 
