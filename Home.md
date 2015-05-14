@@ -16,3 +16,12 @@ Below are listed all available resources provided by the API [routes](https://gi
 - [Auth database routes](https://github.com/ShinDarth/TC-JSON-API/wiki/Auth-routes)
 
 If you don't want the API to share the datas of all databases, just configure the database you need in your **.env** config file.
+
+
+## Search resources filtering with multiple optional paramters
+
+Your application may need to search for resources by looking for multiple parameters, without using always all of them in the same time.
+
+Standard routes don't provide this possibility, for this reason the API provides special routes to allow to fetch data by filtering using  multiple optional parameters.
+
+- [List of all avaible search routes](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes)
