@@ -21,3 +21,6 @@ These routes will retrieve basic informations from **characters** table plus the
 To retrive the basic informations of all currently online characters:
 
 `/online`
+
+
+## TODO: More Character routes will be available soon!
