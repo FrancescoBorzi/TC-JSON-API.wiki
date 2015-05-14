@@ -44,7 +44,7 @@ Example: retrieve an item having "sword of" in its **name**
 
 ### Character
 
-Route:  `/search/creature/`
+Route:  `/search/character/`
 
 Parameters: **id**, **account**, **name**.
 
