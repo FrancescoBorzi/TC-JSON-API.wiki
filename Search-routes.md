@@ -6,7 +6,7 @@ All parameters are optional and interpreted as strings, including numeric IDs. Y
 
 Route:  `/search/creature/`
 
-Parameters: **id**, **name**, **subname**.
+Optional multiple parameters: **id**, **name**, **subname**.
 
 Example: retrieve a creature having "79" in its **entry**, "tyrande" in its **name** and "high" in its **subname**
 
@@ -16,7 +16,7 @@ Example: retrieve a creature having "79" in its **entry**, "tyrande" in its **na
 
 Route:  `/search/quest/`
 
-Parameters: **id**, **name**.
+Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a quest having "people's" in its **name**
 
@@ -26,7 +26,7 @@ Example: retrieve a quest having "people's" in its **name**
 
 Route:  `/search/gameobject/`
 
-Parameters: **id**, **name**, **subname**.
+Optional multiple parameters: **id**, **name**, **subname**.
 
 Example: retrieve a gameobject having "box" in its **name**
 
@@ -36,7 +36,7 @@ Example: retrieve a gameobject having "box" in its **name**
 
 Route:  `/search/item/`
 
-Parameters: **id**, **name**.
+Optional multiple parameters: **id**, **name**.
 
 Example: retrieve an item having "sword of" in its **name**
 
@@ -46,7 +46,7 @@ Example: retrieve an item having "sword of" in its **name**
 
 Route:  `/search/character/`
 
-Parameters: **id**, **account**, **name**.
+Optional multiple parameters: **id**, **account**, **name**.
 
 Example: retrieve a character having "Madrine" in its **name**
 
