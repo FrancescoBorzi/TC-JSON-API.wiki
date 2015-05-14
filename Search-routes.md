@@ -2,6 +2,8 @@
 
 List of search routes that available using multiple optional parameters.
 
+All parameters are interpreted as strings, including numeric IDs.
+
 ### Creature
 
 Route:  `/search/creature/`
