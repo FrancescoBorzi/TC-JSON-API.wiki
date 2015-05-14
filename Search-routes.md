@@ -2,7 +2,7 @@
 
 List of search routes that available using multiple optional parameters.
 
-All parameters are interpreted as strings, including numeric IDs.
+All parameters are optional and interpreted as strings, including numeric IDs. You must pass at least one parameter for each request.
 
 ### Creature
 
