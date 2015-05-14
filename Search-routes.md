@@ -26,7 +26,7 @@ Example: retrieve a quest having "people's" in its **name**
 
 Route:  `/search/gameobject/`
 
-Optional multiple parameters: **id**, **name**, **subname**.
+Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a gameobject having "box" in its **name**
 
