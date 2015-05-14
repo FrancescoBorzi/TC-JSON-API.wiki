@@ -18,7 +18,7 @@ Below are listed all available resources provided by the API [routes](https://gi
 If you don't want the API to share the datas of all databases, just configure the database you need in your **.env** config file.
 
 
-## Search resources filtering with multiple optional paramters
+### Search resources by filtering with multiple optional paramters
 
 Your application may need to search for resources by looking for multiple parameters, without using always all of them in the same time.
 
