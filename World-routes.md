@@ -28,7 +28,7 @@ Given the **numeric** creature_template.entry {id} of a creature, retrieve all c
 
 `/creature/equip_template/{id}`
 
-For further informations about **creature_template** fields see [TrinityCore documentation of creature_equip_template table](http://collab.kpsn.org/display/tc/creature_equip_template).
+For further informations about **creature_equip_template** fields see [TrinityCore documentation of creature_equip_template table](http://collab.kpsn.org/display/tc/creature_equip_template).
 
 ### Spawns
 
