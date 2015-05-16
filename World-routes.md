@@ -22,6 +22,14 @@ If you want to retrieve just the name of a creature {id}, you can use:
 
 `/creature/template/name/{id}`
 
+### Equip Templates
+
+Given the **numeric** creature_template.entry {id} of a creature, retrieve all creature_equip_template fields using:
+
+`/creature/equip_template/{id}`
+
+For further informations about **creature_template** fields see [TrinityCore documentation of creature_equip_template table](http://collab.kpsn.org/display/tc/creature_equip_template).
+
 ### Spawns
 
 You can look for creature spawns by passing the {id} of the creature template (creature_template.entry) and retrieving all spawns of the creature {id}:
