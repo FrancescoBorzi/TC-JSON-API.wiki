@@ -1,6 +1,13 @@
 # World Database routes
 
-Here are listed all routes providing information from the [world database](http://collab.kpsn.org/display/tc/World) of TrinityCore.
+Here are listed all routes providing information from the [world database](http://collab.kpsn.org/display/tc/World) of TrinityCore:
+
+- [Creatures](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#creatures)
+- [Gameobjects](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#gameobjects)
+- [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#items)
+- [Quests](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#quests)
+- [Vendor](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#vendors)
+- [Loot Templates](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#loot-templates)
 
 ## Creatures
 ### Templates
