@@ -30,6 +30,14 @@ Given the **numeric** creature_template.entry {id} of a creature, retrieve all c
 
 For further informations about **creature_equip_template** fields see [TrinityCore documentation of creature_equip_template table](http://collab.kpsn.org/display/tc/creature_equip_template).
 
+### Template Addons
+
+Given the **numeric** creature_template.entry {id} of a creature, retrieve all creature_template_addon fields using:
+
+`/creature/template_addon/{id}`
+
+For further informations about **creature_equip_template** fields see [TrinityCore documentation of creature_template_addon table](http://collab.kpsn.org/display/tc/creature_template_addon).
+
 ### Spawns
 
 You can look for creature spawns by passing the {id} of the creature template (creature_template.entry) and retrieving all spawns of the creature {id}:
@@ -39,6 +47,14 @@ You can look for creature spawns by passing the {id} of the creature template (c
 or by passing the GUID which globally identifies each single spawn:
 
 `/creature/spawn/guid/{guid}`
+
+### Spawns addon
+
+Given the **numeric** creature.guid {guid} of a creature, retrieve all creature_addon fields using:
+
+`/creature/spawn/addon/{guid}`
+
+For further informations about **creature_template** fields see [TrinityCore documentation of creature_addon table](http://collab.kpsn.org/display/tc/creature_addon).
 
 ## Gameobjects
 
