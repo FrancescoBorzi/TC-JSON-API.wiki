@@ -193,7 +193,11 @@ Given the numeric {id} of a creature, you can retrieve the loot template of that
 
 `/loot/creature/{id}`
 
-it will give also the item name for each row.
+it will also give **the item name** for each row, if you don't want that additional external field use:
+
+`/loot/template/creature/{id}`
+
+the result is the same **without the item name** field, which doesn't belong to the *_loot_template table.
 
 Given the numeric {id} of an item, you can retrieve all the creatures having that item in their loot template using:
 
