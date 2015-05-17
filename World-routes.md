@@ -225,7 +225,7 @@ As written before, loot routes like:
 
 will also give **the item name** for each row.
 
-If you don't want that additional external field use:
+If you don't want that additional external field, just use:
 
 `/loot/template/creature/{id}`
 
