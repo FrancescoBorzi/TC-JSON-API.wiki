@@ -57,11 +57,15 @@ or by passing the GUID which globally identifies each single spawn:
 
 ### Spawns addon
 
+Given the **numeric** creature_template.entry {id} of a creature, retrieve all creature_addon fields using:
+
+`/creature/spawn/addon/id/{id}`
+
 Given the **numeric** creature.guid {guid} of a creature, retrieve all creature_addon fields using:
 
-`/creature/spawn/addon/{guid}`
+`/creature/spawn/addon/guid/{guid}`
 
-For further informations about **creature_template** fields see [TrinityCore documentation of creature_addon table](http://collab.kpsn.org/display/tc/creature_addon).
+For further informations about **creature_addon** fields see [TrinityCore documentation of creature_addon table](http://collab.kpsn.org/display/tc/creature_addon).
 
 ## Gameobjects
 
