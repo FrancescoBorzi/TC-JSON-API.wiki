@@ -7,6 +7,7 @@ Here are listed all routes providing information from the [world database](http:
 - [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#items)
 - [Quests](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#quests)
 - [Vendors](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#vendors)
+- [Trainers](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#trainers)
 - [Loot Templates](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#loot-templates)
 
 ## Creatures
@@ -177,9 +178,21 @@ If you want to get **only** the npc_vendor fields (without the names) use:
 
 and:
 
-`/vendor/item/{id}`
+`/npc_vendor/item/{id}`
 
 For further informations about **npc_vendor** fields see [TrinityCore documentation of npc_vendor table](http://collab.kpsn.org/display/tc/npc_vendor).
+
+## Trainers
+
+You can look for trainer relations by passing the {id} of the creature (creature_template.entry) and retrieving all items sold by the creature {id}:
+
+`/npc_trainer/creature/{id}`
+
+or by passing the {id} of the spell, retrieving all creatures that train the spell {id}:
+
+`/npc_trainer/spell/{id}`
+
+For further informations about **npc_trainer** fields see [TrinityCore documentation of npc_vendor table](http://collab.kpsn.org/display/tc/npc_trainer).
 
 ## Loot templates
 
