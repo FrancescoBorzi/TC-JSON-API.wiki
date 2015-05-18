@@ -169,6 +169,16 @@ or by passing the {id} of the item, retrieving all creatures that sold the item 
 
 `/vendor/item/{id}`
 
+with these 2 routes you will get also, respectively, the item names and the creature names.
+
+If you want to get **only** the npc_vendor fields (without the names) use:
+
+`/npc_vendor/creature/{id}`
+
+and:
+
+`/vendor/item/{id}`
+
 For further informations about **npc_vendor** fields see [TrinityCore documentation of npc_vendor table](http://collab.kpsn.org/display/tc/npc_vendor).
 
 ## Loot templates
