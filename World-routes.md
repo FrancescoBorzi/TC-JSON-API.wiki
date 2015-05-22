@@ -111,6 +111,14 @@ If you want to retrieve just the name of an item {id}, you can use:
 
 `/item/template/name/{id}`
 
+### Enchantment Templates
+
+Given the **numeric** item_template.entry {id} of an item, retrieve all item template fields using:
+
+`/item/enchantment/{id}`
+
+For further informations about **item_enchantment_template** fields see [TrinityCore documentation of item_enchantment_template table](http://collab.kpsn.org/display/tc/item_enchantment_template).
+
 ## Quests
 ### Templates
 Given the **numeric** quest_template.id {id} of a quest, retrieve all quest template fields using:
