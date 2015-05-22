@@ -97,7 +97,7 @@ or by passing the GUID which globally identifies each single spawn:
 
 ## Items
 ### Templates
-Given the **numeric** item_template.entry {id} of an item, retrieve all item template fields using:
+Given the **numeric** item_template.entry {id} of an item, retrieve all item enchantment template fields using:
 
 `/item/template/{id}`
 
