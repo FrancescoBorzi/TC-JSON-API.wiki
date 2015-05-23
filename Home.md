@@ -1,4 +1,8 @@
-# Available routes
+## How to install
+
+Installation instructions are available [here](https://github.com/ShinDarth/TC-JSON-API/blob/3.3.5/INSTALL.md).
+
+## Available routes
 
 In order to perform calls to the API, you have to send http request to the **public** directory. 
 For example, if you have installed your API in under the "TC-JSON-API" directory inside your local web server main directory, you have to perform an http request to:
