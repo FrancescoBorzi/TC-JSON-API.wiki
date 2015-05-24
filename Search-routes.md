@@ -52,4 +52,4 @@ Example: retrieve a character having "Madrine" in its **name**
 
 `/search/character/?name=Madrine`
 
-Note: it is case sensitive, so character name "Nadrine" it's different than "nadrine".
+Note: it is case sensitive, so character name "Nadrine" is different than "nadrine".
