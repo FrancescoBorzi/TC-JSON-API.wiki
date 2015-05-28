@@ -4,6 +4,11 @@ All parameters are optional and interpreted as strings, including numeric IDs. Y
 
 You can search for:
 - [Creatures](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-creatures)
+- [Quests](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-quests)
+- [Gameobjects](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-gameobjects)
+- [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-items)
+- [Characters](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-characters)
+- [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-smartai-scripts)
 
 
 ### Search for Creatures
