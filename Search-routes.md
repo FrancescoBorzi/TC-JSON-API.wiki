@@ -70,4 +70,13 @@ Note: it is case sensitive, so character name "Nadrine" is different than "nadri
 
 ### Search for SmartAI scripts
 
-TODO
+Route:  `/search/smart_scripts/`
+
+Optional multiple parameters: **entryorgyud**, **source_type**.
+
+Example: retrieve all creature scripts
+
+`/search/smart_scripts/?source_type=0`
+
+(see [smart_scripts](http://collab.kpsn.org/display/tc/smart_scripts) table documentation).
+
