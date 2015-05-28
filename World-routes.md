@@ -9,6 +9,7 @@ Here are listed all routes providing information from the [world database](http:
 - [Vendors](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#vendors)
 - [Trainers](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#trainers)
 - [Loot Templates](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#loot-templates)
+- [SmartAI Scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#smartai-scripts)
 
 ## Creatures
 ### Templates
@@ -273,3 +274,13 @@ If you don't want that additional external field, just use:
 `/loot/template/creature/{id}`
 
 the result is the same **without the item name** field, which doesn't belong to the *_loot_template table.
+
+### SmartAI scripts
+
+You can retrieve all scripts of an entity identified by the couple ({source_type}, {entryorguid}) by using:
+
+`/smart_scripts/{source_type}/{entryorguid}`
+
+For further informations about **smart_scripts** fields see [TrinityCore documentation of smart_scripts table](http://collab.kpsn.org/display/tc/smart_scripts).
+
+
