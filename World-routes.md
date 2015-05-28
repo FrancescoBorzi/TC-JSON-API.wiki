@@ -9,7 +9,7 @@ Here are listed all routes providing information from the [world database](http:
 - [Vendors](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#vendors)
 - [Trainers](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#trainers)
 - [Loot Templates](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#loot-templates)
-- [SmartAI Scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#smartai-scripts)
+- [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes#smartai-scripts)
 
 ## Creatures
 ### Templates
