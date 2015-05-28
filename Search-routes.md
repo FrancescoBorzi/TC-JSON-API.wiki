@@ -2,7 +2,11 @@ List of search routes that available using multiple optional parameters.
 
 All parameters are optional and interpreted as strings, including numeric IDs. You must pass at least one parameter for each request.
 
-### Creature
+You can search for:
+- [Creatures](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-creatures)
+
+
+### Search for Creatures
 
 Route:  `/search/creature/`
 
@@ -12,7 +16,8 @@ Example: retrieve a creature having "79" in its **entry**, "tyrande" in its **na
 
 `/search/creature/?id=79&name=tyrande&subname=high`
 
-### Quest
+
+### Search for Quests
 
 Route:  `/search/quest/`
 
@@ -22,7 +27,8 @@ Example: retrieve a quest having "people's" in its **name**
 
 `/search/quest/?name=people's`
 
-### Gameobject
+
+### Search for Gameobjects
 
 Route:  `/search/gameobject/`
 
@@ -32,7 +38,8 @@ Example: retrieve a gameobject having "box" in its **name**
 
 `/search/gameobject/?name=box`
 
-### Item
+
+### Search for Items
 
 Route:  `/search/item/`
 
@@ -42,7 +49,8 @@ Example: retrieve an item having "sword of" in its **name**
 
 `/search/item/?name=sword of`
 
-### Character
+
+### Search for Characters
 
 Route:  `/search/character/`
 
@@ -53,3 +61,8 @@ Example: retrieve a character having "Madrine" in its **name**
 `/search/character/?name=Madrine`
 
 Note: it is case sensitive, so character name "Nadrine" is different than "nadrine".
+
+
+### Search for SmartAI scripts
+
+TODO
