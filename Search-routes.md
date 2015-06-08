@@ -80,3 +80,16 @@ Example: retrieve all creature scripts
 
 (see [smart_scripts](http://collab.kpsn.org/display/tc/smart_scripts) table documentation).
 
+
+
+## Search for DBC
+
+### map
+
+Route: `/search/dbc/maps_wotlk/
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a map having "Ruby Sanctum" in its **name**
+
+`/search/dbc/maps_wotlk/?name=Ruby Sanctum`
