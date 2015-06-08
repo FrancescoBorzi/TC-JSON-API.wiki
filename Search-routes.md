@@ -9,6 +9,7 @@ You can search for:
 - [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-items)
 - [Characters](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-characters)
 - [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-smartai-scripts)
+- [DBC](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-dbc)
 
 
 ### Search for Creatures
@@ -86,7 +87,7 @@ Example: retrieve all creature scripts
 
 ### map
 
-Route: `/search/dbc/maps_wotlk/
+Route: `/search/dbc/maps_wotlk/`
 
 Optional multiple parameters: **id**, **name**.
 
