@@ -73,7 +73,7 @@ Note: it is case sensitive, so character name "Nadrine" is different than "nadri
 
 Route:  `/search/smart_scripts/`
 
-Optional multiple parameters: **entryorgyud**, **source_type**.
+Optional multiple parameters: **entryorgyud**, **source_type**, **comment**.
 
 Example: retrieve all creature scripts
 
