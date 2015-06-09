@@ -85,7 +85,7 @@ Example: retrieve all creature scripts
 
 ## Search for DBC
 
-### map
+### maps_wotlk
 
 Route: `/search/dbc/maps_wotlk/`
 
