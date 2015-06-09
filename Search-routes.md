@@ -94,3 +94,25 @@ Optional multiple parameters: **id**, **name**.
 Example: retrieve a map having "Ruby Sanctum" in its **name**
 
 `/search/dbc/maps_wotlk/?name=Ruby Sanctum`
+
+
+### spells_wotlk
+
+Route: `/search/dbc/spells_wotlk/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a map having "Ambush" in its **name**
+
+`/search/dbc/spells_wotlk/?name=Ambush`
+
+
+### skills_wotlk
+
+Route: `/search/dbc/skills_wotlk/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a map having "Beast Mastery" in its **name**
+
+`/search/dbc/skills_wotlk/?name=Beast Mastery`
