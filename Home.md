@@ -18,6 +18,7 @@ Below are listed all available resources provided by the API [routes](https://gi
 - [World database routes](https://github.com/ShinDarth/TC-JSON-API/wiki/World-routes)
 - [Characters database routes](https://github.com/ShinDarth/TC-JSON-API/wiki/Characters-routes)
 - [Auth database routes](https://github.com/ShinDarth/TC-JSON-API/wiki/Auth-routes)
+- [DBC routes](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes) (using *sqlite* database **/storage/database/sqlite_database.db**)
 
 If you don't want the API to share the datas of all databases, just configure the database you need in your **.env** config file.
 
