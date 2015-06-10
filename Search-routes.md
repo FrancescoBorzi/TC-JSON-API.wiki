@@ -116,3 +116,13 @@ Optional multiple parameters: **id**, **name**.
 Example: retrieve a map having "Beast Mastery" in its **name**
 
 `/search/dbc/skills_wotlk/?name=Beast Mastery`
+
+### areas_and_zones_wotlk
+
+Route: `/search/dbc/areas_and_zones_wotlk/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a map having "Durotar" in its **name**
+
+`/search/dbc/areas_and_zones_wotlk/?name=Durotar`
