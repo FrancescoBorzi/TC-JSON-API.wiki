@@ -4,6 +4,11 @@ Here are listed all routes providing information from the **sqlite database** of
 Available routes:
 
 - [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
 
 
 ## Achievements
