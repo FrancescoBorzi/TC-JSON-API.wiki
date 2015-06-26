@@ -8,7 +8,7 @@ Available routes:
 
 ## Achievements
 
-Given the **numeric** {id} of a spell, retrieve the couple (id, name) of the achievement:
+Given the **numeric** {id} of an achievement, retrieve the couple (id, name) of the achievement:
 
 `/dbc/achievements_wotlk/{id}`
 
