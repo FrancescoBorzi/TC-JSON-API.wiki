@@ -93,7 +93,7 @@ Route:
 
 Optional multiple parameters: **id**, **name**.
 
-Example: retrieve a achievements having "eye of" in its **name**
+Example: retrieve an achievements having "eye of" in its **name**
 
 `/search/dbc/achievements_wotlk/?name=eye of`
 
@@ -130,7 +130,7 @@ Route:
 
 Optional multiple parameters: **id**, **name**.
 
-Example: retrieve a factions having "Stormwind" in its **name**
+Example: retrieve a faction having "Stormwind" in its **name**
 
 `/search/dbc/emotes_wotlk/?name=Stormwind`
 
@@ -142,7 +142,7 @@ Route:
 
 Optional multiple parameters: **id**, **name**.
 
-Example: retrieve a languages having "Danassian" in its **name**
+Example: retrieve a language having "Danassian" in its **name**
 
 `/search/dbc/emotes_wotlk/?name=Danassian`
 
@@ -158,7 +158,7 @@ Example: retrieve a map having "Ruby Sanctum" in its **name**
 `/search/dbc/maps_wotlk/?name=Ruby Sanctum`
 
 
-### Languages
+### Player Title
 
 Route:
 `/search/dbc/player_titles_wotlk/`
@@ -166,9 +166,9 @@ Route:
 
 Optional multiple parameters: **id**, **title**.
 
-Example: retrieve a player title having "Danassian" in its **title**
+Example: retrieve a player title having "diplomat" in its **title**
 
-`/search/dbc/player_titles_wotlk/?title=Danassian`
+`/search/dbc/player_titles_wotlk/?title=diplomat`
 
 
 ### skills
@@ -193,7 +193,7 @@ Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a sound having "arcane" in its **name**
 
-`/search/dbc/sound_entries_wotlk/?title=arcane`
+`/search/dbc/sound_entries_wotlk/?name=arcane`
 
 
 ### spells
@@ -216,5 +216,5 @@ Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a taxi node having "arcane" in its **name**
 
-`/search/dbc/taxi_nodes_wotlk/?title=arcane`
+`/search/dbc/taxi_nodes_wotlk/?name=arcane`
 
