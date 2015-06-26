@@ -85,7 +85,7 @@ Example: retrieve all creature scripts
 
 ## Search for DBC
 
-### maps_wotlk
+### maps
 
 Route: `/search/dbc/maps_wotlk/`
 
@@ -96,7 +96,7 @@ Example: retrieve a map having "Ruby Sanctum" in its **name**
 `/search/dbc/maps_wotlk/?name=Ruby Sanctum`
 
 
-### spells_wotlk
+### spells
 
 Route: `/search/dbc/spells_wotlk/`
 
@@ -107,9 +107,11 @@ Example: retrieve a map having "Ambush" in its **name**
 `/search/dbc/spells_wotlk/?name=Ambush`
 
 
-### skills_wotlk
+### skills
 
-Route: `/search/dbc/skills_wotlk/`
+Route:
+`/search/dbc/skills_wotlk/`
+`/search/dbc/skills_wod/`
 
 Optional multiple parameters: **id**, **name**.
 
@@ -119,7 +121,9 @@ Example: retrieve a map having "Beast Mastery" in its **name**
 
 ### areas_and_zones_wotlk
 
-Route: `/search/dbc/areas_and_zones_wotlk/`
+Route:
+`/search/dbc/areas_and_zones_wotlk/`
+`/search/dbc/areas_and_zones_wod/`
 
 Optional multiple parameters: **id**, **name**.
 
