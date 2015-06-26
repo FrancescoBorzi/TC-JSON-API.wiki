@@ -98,7 +98,7 @@ Example: retrieve an achievements having "eye of" in its **name**
 `/search/dbc/achievements_wotlk/?name=eye of`
 
 
-### areas_and_zones_wotlk
+### Areas_and_zones_wotlk
 
 Route:
 `/search/dbc/areas_and_zones_wotlk/`
@@ -147,7 +147,7 @@ Example: retrieve a language having "Danassian" in its **name**
 `/search/dbc/emotes_wotlk/?name=Danassian`
 
 
-### maps
+### Maps
 
 Route: `/search/dbc/maps_wotlk/`
 
