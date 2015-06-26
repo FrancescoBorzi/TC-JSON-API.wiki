@@ -3,12 +3,18 @@
 Here are listed all routes providing information from the **sqlite database** of the Discover-'s SAI Editor **/storage/database/sqlite_database.db** file.
 Available routes:
 
+- [Achievements](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#achievements)
+- [Areas and Zones](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#areas_and_zones)
+- [Areatriggers](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#areatriggers)
+- [Emotes](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#emotes)
+- [Factions](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#factions)
+- [Languages](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#languages)
+- [Maps](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#maps)
+- [Player Titles](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#player_titles)
+- [Skills](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#skills)
+- [Sound Entries](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#sound_entries)
 - [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
-- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
-- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
-- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
-- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
-- [Spells](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#spells)
+- [Taxi Nodes](https://github.com/ShinDarth/TC-JSON-API/wiki/DBC-routes#taxi_nodes)
 
 
 ## Achievements
