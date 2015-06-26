@@ -85,6 +85,68 @@ Example: retrieve all creature scripts
 
 ## Search for DBC
 
+### Achievements
+
+Route:
+`/search/dbc/achievements_wotlk/`
+`/search/dbc/achievements_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a achievements having "eye of" in its **name**
+
+`/search/dbc/achievements_wotlk/?name=eye of`
+
+
+### areas_and_zones_wotlk
+
+Route:
+`/search/dbc/areas_and_zones_wotlk/`
+`/search/dbc/areas_and_zones_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve an area having "Durotar" in its **name**
+
+`/search/dbc/areas_and_zones_wotlk/?name=Durotar`
+
+### Emotes
+
+Route:
+`/search/dbc/emotes_wotlk/`
+`/search/dbc/emotes_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve an emotes having "oneshot" in its **name**
+
+`/search/dbc/emotes_wotlk/?name=oneshot`
+
+### Factions
+
+Route:
+`/search/dbc/factions_wotlk/`
+`/search/dbc/factions_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a factions having "Stormwind" in its **name**
+
+`/search/dbc/emotes_wotlk/?name=Stormwind`
+
+### Languages
+
+Route:
+`/search/dbc/languages_wotlk/`
+`/search/dbc/languages_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a languages having "Danassian" in its **name**
+
+`/search/dbc/emotes_wotlk/?name=Danassian`
+
+
 ### maps
 
 Route: `/search/dbc/maps_wotlk/`
@@ -96,15 +158,17 @@ Example: retrieve a map having "Ruby Sanctum" in its **name**
 `/search/dbc/maps_wotlk/?name=Ruby Sanctum`
 
 
-### spells
+### Languages
 
-Route: `/search/dbc/spells_wotlk/`
+Route:
+`/search/dbc/player_titles_wotlk/`
+`/search/dbc/player_titles_wod/`
 
-Optional multiple parameters: **id**, **name**.
+Optional multiple parameters: **id**, **title**.
 
-Example: retrieve a map having "Ambush" in its **name**
+Example: retrieve a player title having "Danassian" in its **title**
 
-`/search/dbc/spells_wotlk/?name=Ambush`
+`/search/dbc/player_titles_wotlk/?title=Danassian`
 
 
 ### skills
@@ -119,14 +183,38 @@ Example: retrieve a map having "Beast Mastery" in its **name**
 
 `/search/dbc/skills_wotlk/?name=Beast Mastery`
 
-### areas_and_zones_wotlk
+
+### Sound Entries
 
 Route:
-`/search/dbc/areas_and_zones_wotlk/`
-`/search/dbc/areas_and_zones_wod/`
+`/search/dbc/sound_entries_wotlk/`
 
 Optional multiple parameters: **id**, **name**.
 
-Example: retrieve a map having "Durotar" in its **name**
+Example: retrieve a sound having "arcane" in its **name**
 
-`/search/dbc/areas_and_zones_wotlk/?name=Durotar`
+`/search/dbc/sound_entries_wotlk/?title=arcane`
+
+
+### spells
+
+Route: `/search/dbc/spells_wotlk/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a spell having "Ambush" in its **name**
+
+`/search/dbc/spells_wotlk/?name=Ambush`
+
+### Taxi Nodes
+
+Route:
+`/search/dbc/taxi_nodes_wotlk/`
+`/search/dbc/taxi_nodes_wod/`
+
+Optional multiple parameters: **id**, **name**.
+
+Example: retrieve a taxi node having "arcane" in its **name**
+
+`/search/dbc/taxi_nodes_wotlk/?title=arcane`
+
