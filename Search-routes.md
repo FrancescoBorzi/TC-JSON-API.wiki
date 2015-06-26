@@ -171,7 +171,7 @@ Example: retrieve a player title having "diplomat" in its **title**
 `/search/dbc/player_titles_wotlk/?title=diplomat`
 
 
-### skills
+### Skills
 
 Route:
 `/search/dbc/skills_wotlk/`
@@ -196,7 +196,7 @@ Example: retrieve a sound having "arcane" in its **name**
 `/search/dbc/sound_entries_wotlk/?name=arcane`
 
 
-### spells
+### Spells
 
 Route: `/search/dbc/spells_wotlk/`
 
