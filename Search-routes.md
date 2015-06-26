@@ -214,7 +214,7 @@ Route:
 
 Optional multiple parameters: **id**, **name**.
 
-Example: retrieve a taxi node having "arcane" in its **name**
+Example: retrieve a taxi node having "abbey" in its **name**
 
-`/search/dbc/taxi_nodes_wotlk/?name=arcane`
+`/search/dbc/taxi_nodes_wotlk/?name=abbey`
 
