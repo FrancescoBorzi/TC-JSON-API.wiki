@@ -85,136 +85,132 @@ Example: retrieve all creature scripts
 
 ## Search for DBC
 
+Majority of following routes are available for 6.x too, you need just to pass an additional parameter ```version``` having value ```6``` to use 6.x DBC, example:
+
+`/search/dbc/achievements/?name=eye of&version=6`
+
 ### Achievements
 
 Route:
-`/search/dbc/achievements_wotlk/`
-`/search/dbc/achievements_wod/`
+`/search/dbc/achievements`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve an achievements having "eye of" in its **name**
 
-`/search/dbc/achievements_wotlk/?name=eye of`
+`/search/dbc/achievements/?name=eye of`
 
 
-### Areas_and_zones_wotlk
+### Areas_and_zones
 
 Route:
-`/search/dbc/areas_and_zones_wotlk/`
-`/search/dbc/areas_and_zones_wod/`
+`/search/dbc/areas_and_zones`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve an area having "Durotar" in its **name**
 
-`/search/dbc/areas_and_zones_wotlk/?name=Durotar`
+`/search/dbc/areas_and_zones/?name=Durotar`
 
 ### Emotes
 
 Route:
-`/search/dbc/emotes_wotlk/`
-`/search/dbc/emotes_wod/`
+`/search/dbc/emotes`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve an emotes having "oneshot" in its **name**
 
-`/search/dbc/emotes_wotlk/?name=oneshot`
+`/search/dbc/emotes/?name=oneshot`
 
 ### Factions
 
 Route:
-`/search/dbc/factions_wotlk/`
-`/search/dbc/factions_wod/`
+`/search/dbc/factions`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a faction having "Stormwind" in its **name**
 
-`/search/dbc/emotes_wotlk/?name=Stormwind`
+`/search/dbc/emotes/?name=Stormwind`
 
 ### Languages
 
 Route:
-`/search/dbc/languages_wotlk/`
-`/search/dbc/languages_wod/`
+`/search/dbc/languages`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a language having "Danassian" in its **name**
 
-`/search/dbc/emotes_wotlk/?name=Danassian`
+`/search/dbc/emotes/?name=Danassian`
 
 
 ### Maps
 
-Route: `/search/dbc/maps_wotlk/`
+Route: `/search/dbc/maps/`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a map having "Ruby Sanctum" in its **name**
 
-`/search/dbc/maps_wotlk/?name=Ruby Sanctum`
+`/search/dbc/maps/?name=Ruby Sanctum`
 
 
 ### Player Title
 
 Route:
-`/search/dbc/player_titles_wotlk/`
-`/search/dbc/player_titles_wod/`
+`/search/dbc/player_titles`
 
 Optional multiple parameters: **id**, **title**.
 
 Example: retrieve a player title having "diplomat" in its **title**
 
-`/search/dbc/player_titles_wotlk/?title=diplomat`
+`/search/dbc/player_titles/?title=diplomat`
 
 
 ### Skills
 
 Route:
-`/search/dbc/skills_wotlk/`
-`/search/dbc/skills_wod/`
+`/search/dbc/skills`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a map having "Beast Mastery" in its **name**
 
-`/search/dbc/skills_wotlk/?name=Beast Mastery`
+`/search/dbc/skills/?name=Beast Mastery`
 
 
 ### Sound Entries
 
 Route:
-`/search/dbc/sound_entries_wotlk/`
+`/search/dbc/sound_entries/`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a sound having "arcane" in its **name**
 
-`/search/dbc/sound_entries_wotlk/?name=arcane`
+`/search/dbc/sound_entries/?name=arcane`
 
 
 ### Spells
 
-Route: `/search/dbc/spells_wotlk/`
+Route: `/search/dbc/spells/`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a spell having "Ambush" in its **name**
 
-`/search/dbc/spells_wotlk/?name=Ambush`
+`/search/dbc/spells/?name=Ambush`
 
 ### Taxi Nodes
 
 Route:
-`/search/dbc/taxi_nodes_wotlk/`
-`/search/dbc/taxi_nodes_wod/`
+`/search/dbc/taxi_nodes`
 
 Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a taxi node having "abbey" in its **name**
 
-`/search/dbc/taxi_nodes_wotlk/?name=abbey`
+`/search/dbc/taxi_nodes/?name=abbey`
 
