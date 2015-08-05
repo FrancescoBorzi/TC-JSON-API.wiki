@@ -143,7 +143,7 @@ Optional multiple parameters: **id**, **name**.
 
 Example: retrieve a language having "Danassian" in its **name**
 
-`/search/dbc/emotes/?name=Danassian`
+`/search/dbc/languages/?name=Danassian`
 
 
 ### Maps
