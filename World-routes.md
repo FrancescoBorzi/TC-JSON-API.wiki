@@ -137,42 +137,42 @@ If you want to retrieve just the Title of a quest {id}, you can use:
 
 `/quest/template/title/{id}`
 
-### Quest details
+### Details
 
 Given the **numeric** quest_details.ID {id} of a quest, retrieve all quest details fields using:
 
 `/quest/details/{id}`
 
 
-### Quest objectives
+### Objectives
 
 Given the **numeric** quest_objectives.QuestID {id} of a quest, retrieve all quest objectives fields using:
 
 `/quest/objectives/{id}`
 
 
-### Quest offer reward
+### Offer Reward
 
 Given the **numeric** quest_offer_reward.ID {id} of a quest, retrieve all quest offer reward fields using:
 
 `/quest/offer_reward/{id}`
 
 
-### Quest poi
+### Quest Poi
 
 Given the **numeric** quest_poi.QuestID {id} of a quest, retrieve all quest poi fields using:
 
 `/quest/poi/{id}`
 
 
-### Quest poi points
+### Quest Poi Points
 
 Given the **numeric** quest_poi_points.QuestID {id} of a quest, retrieve all quest poi points fields using:
 
 `/quest/poi/points/{id}`
 
 
-### Quest request items
+### Request Items
 
 Given the **numeric** quest_request_items.ID {id} of a quest, retrieve all quest request items fields using:
 
