@@ -88,7 +88,7 @@ Example: retrieve all creature scripts
 
 Route:  `/search/guid/`
 
-Optional multiple parameters: **startid**, **numguid**, **table**, **continuos**.
+Optional multiple parameters: **startid**, **numguid**, **table**, **continuous**.
 
 tables supported: **creature**, **gameobject**, **waypoint_scripts**, **pool_template**, **game_event**, **creature_equip_template**, **trinity_string**
 
