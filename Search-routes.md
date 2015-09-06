@@ -90,7 +90,7 @@ Route:  `/search/guid/`
 
 Optional multiple parameters: **startid**, **numguid**, **table**, **continuos**.
 
-table supported: **creature**, **gameobject**, **waypoint_scripts**, **pool_template**, **game_event**, **creature_equip_template**, **trinity_string**
+tables supported: **creature**, **gameobject**, **waypoint_scripts**, **pool_template**, **game_event**, **creature_equip_template**, **trinity_string**
 
 Example: retrieve 10 unusued guid in table creature
 
