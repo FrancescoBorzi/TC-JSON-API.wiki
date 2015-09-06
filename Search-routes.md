@@ -9,6 +9,7 @@ You can search for:
 - [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-items)
 - [Characters](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-characters)
 - [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-smartai-scripts)
+- [Unusued Guid Search](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#unusued-guid-search)
 - [DBC](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-dbc)
 
 
@@ -81,6 +82,23 @@ Example: retrieve all creature scripts
 
 (see [smart_scripts](http://collab.kpsn.org/display/tc/smart_scripts) table documentation).
 
+
+## Unusued Guid Search
+
+
+Route:  `/search/guid/`
+
+Optional multiple parameters: **startid**, **numguid**, **table**, **continuos**.
+
+table supported: **creature**, **gameobject**, **waypoint_scripts**, **pool_template**, **game_event**, **creature_equip_template**, **trinity_string**
+
+Example: retrieve 10 unusued guid in table creature
+
+`/search/guid/?startid=1&numguid=10&table=creature`
+
+Another example: retrieve 10 unusued and consecutive guid in table waypoint_scripts
+
+`/search/guid/?startid=1&numguid=10&table=waypoint_scripts&continuos=1`
 
 
 ## Search for DBC
