@@ -98,7 +98,7 @@ Example: retrieve 10 unusued guid in table creature
 
 Another example: retrieve 10 unusued and consecutive guid in table waypoint_scripts
 
-`/search/guid/?startid=1&numguid=10&table=waypoint_scripts&continuos=1`
+`/search/guid/?startid=1&numguid=10&table=waypoint_scripts&continuous=1`
 
 
 ## Search for DBC
