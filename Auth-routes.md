@@ -8,7 +8,8 @@ Route: `/uptime`
 
 Optional multiple parameters: **realmid**, **time**.
 
-Using realmid parameter to choose which realm uptime to get
+Using realmid parameter to choose which realm uptime to get.
+
 Using time to get the string "uptime" converted to Day, Hours and Mins.
 
 Example:
