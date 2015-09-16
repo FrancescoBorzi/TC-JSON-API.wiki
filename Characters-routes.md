@@ -37,9 +37,9 @@ Optional multiple parameters: **level**, **startplayer**, **numplayer**.
 
 To retrieve the first 50 name,race,class,level,totalKills of players ordered by totalKills.
 
-Using: **level** to filter the tophonor, **startplayer** to filter where the route start to list the players, **numplayer** to select how many players select after the startplayer
+Using: **level** to filter the tophonor, **startplayer** to filter where the route start to list the players, **numplayer** to select how many players select after the startplayer.
 
-Example: retrieve 100 players with level 80 after the top 10 players in the tophonor
+Example: retrieve 100 players with level 80 after the top 10 players in the tophonor.
 
 `/tophonor?level=80&startplayer=10&numplayer=100`
 
