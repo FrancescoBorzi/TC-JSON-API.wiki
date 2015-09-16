@@ -9,7 +9,8 @@ You can search for:
 - [Items](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-items)
 - [Characters](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-characters)
 - [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-smartai-scripts)
-- [Unusued Guid Search](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#unusued-guid-search)
+- [Unusued GUIDs](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#unusued-guid-search)
+- [Tickets](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#tickets)
 - [DBC](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-dbc)
 
 
@@ -99,6 +100,20 @@ Example: retrieve 10 unusued guid in table creature
 Another example: retrieve 10 unusued and consecutive guid in table waypoint_scripts
 
 `/search/guid/?startid=1&numguid=10&table=waypoint_scripts&continuous=1`
+
+
+
+## Tickets
+
+
+Route:  `/search/tickets/`
+
+Optional multiple parameters: *closedBy*, *createTime*, *lastModifiedTime*, *id*, *playerGuid*, *name*, *description*, *assignedTo*, *comment*, *response*.
+
+Example: retrieve all open tickets:
+
+`/search/tickets?closedBy=0`
+
 
 
 ## Search for DBC
