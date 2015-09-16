@@ -110,7 +110,7 @@ Route:  `/search/tickets/`
 
 Optional multiple parameters: *closedBy*, *createTime*, *lastModifiedTime*, *id*, *playerGuid*, *name*, *description*, *assignedTo*, *comment*, *response*.
 
-Example: retrieve all open tickets:
+Example: retrieve all open tickets
 
 `/search/tickets?closedBy=0`
 
