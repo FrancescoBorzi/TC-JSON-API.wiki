@@ -31,7 +31,7 @@ To retrieve the basic informations of all currently online characters:
 
 ### Top Honor
 
-Route: '/tophonor'
+Route: `/tophonor`
 
 Optional multiple parameters: **level**, **startplayer**, **numplayer**.
 
@@ -41,7 +41,7 @@ Using: **level** to filter the tophonor, **startplayer** to filter where the rou
 
 Example: retrieve 100 players with level 80 after the top 10 players in the tophonor
 
-'/tophonor?level=80&startplayer=10&numplayer=100'
+`/tophonor?level=80&startplayer=10&numplayer=100`
 
 
 ## TODO: More Character routes will be available soon!
