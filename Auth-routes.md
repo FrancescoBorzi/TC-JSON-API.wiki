@@ -15,3 +15,6 @@ Using **time** to get the string "uptime" converted into Day, Hours and Mins.
 Example:
 
 `/uptime?realmid=1&time`
+
+
+#TODO: More Character routes will be available soon!
