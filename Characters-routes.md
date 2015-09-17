@@ -44,4 +44,32 @@ Example: retrieve 100 players with level 80 after the top 10 players in the toph
 `/tophonor?level=80&startplayer=10&numplayer=100`
 
 
+### Arena
+
+## arena_team_member
+
+Route: `/arena_team_member/?teamid={arenaTeamId}&guid={guid}`
+
+Optional multiple parameters: **teamid**, **guid**.
+
+Examples:
+retrieve all arena_team_member data of guid 1
+`/arena_team_member/?guid=1`
+
+retrieve all arena_team_member data with guid 1 and teamid 1
+`/arena_team_member/?teamid=1&guid=1
+
+##arena_team
+Route: `/arena_team/{arenaTeamId}`
+
+Given the **numeric** arena_team.arenaTeamId {arenaTeamId} of a character to retrieve all informations of the arena_team table.
+
+
+##character_arena_stats
+Route: `/character_arena_stats/{guid}`
+
+Given the **numeric** characters.guid {guid} of a character to retrieve all informations of the character_arena_stats table.
+
+
+
 ## TODO: More Character routes will be available soon!
