@@ -23,6 +23,11 @@ Below are listed all available resources provided by the API [routes](https://gi
 If you don't want the API to share the datas of all databases, just configure the database you need in your **.env** config file.
 
 
+### Version parameter
+
+Using the ```version``` optional parameter you can specify the game version. By default the API supports the 3.3.5 game version, if you set: ```version=6``` the game version will be 6.x (Warlords of Draenor).
+
+
 ### Search resources by filtering with multiple optional paramters
 
 Your application may need to search for resources by looking for multiple parameters, without using always all of them in the same time.
