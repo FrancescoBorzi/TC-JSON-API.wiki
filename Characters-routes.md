@@ -52,11 +52,12 @@ Route: `/arena_team/id/{arenaTeamId}`
 
 Given the **numeric** arena_team.arenaTeamId {arenaTeamId} of a character to retrieve all informations of the arena_team table.
 
+
 Route: `/arena_team/type/{type}`
 
 Given the **numeric** arena_team.type {type} of a team to retrieve all informations of the arena_team table.
 
-example: Retrieve all team 3v3 data
+Example: Retrieve all team 3v3 data
 
 `/arena_team/type/3/`
 
