@@ -11,6 +11,7 @@ You can search for:
 - [SmartAI scripts](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-smartai-scripts)
 - [Unusued GUIDs](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#unusued-guid-search)
 - [Tickets](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#tickets)
+- [Worldstates](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#worldstates)
 - [DBC](https://github.com/ShinDarth/TC-JSON-API/wiki/Search-routes#search-for-dbc)
 
 
@@ -114,6 +115,12 @@ Or you can retrieve all **unresolved** tickets using:
 
 `/search/tickets?unresolved=1`
 
+
+## Worldstates
+
+Route:  `/search/worldstates/`
+
+Optional multiple parameters: *comment*.
 
 
 ## Search for DBC
