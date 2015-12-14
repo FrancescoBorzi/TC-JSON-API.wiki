@@ -44,31 +44,34 @@ Example: retrieve 100 players with level 80 after the top 10 players in the toph
 `/tophonor?level=80&startplayer=10&numplayer=100`
 
 
-### Arena
-
-##arena_team
+###arena_team
 
 Route: `/arena_team/id/{arenaTeamId}`
 
-Given the **numeric** arena_team.arenaTeamId {arenaTeamId} of a character to retrieve all informations of the arena_team table.
+Given the **numeric** arena_team.arenaTeamId {arenaTeamId} of a character, it retrieves all informations of the arena_team table.
 
 
 Route: `/arena_team/type/{type}`
 
-Given the **numeric** arena_team.type {type} of a team to retrieve all informations of the arena_team table.
+Given the **numeric** arena_team.type {type} of a team, it retrieves all informations of the arena_team table.
 
 Example: Retrieve all team 3v3 data
 
 `/arena_team/type/3/`
 
 
-##arena_team_member
+###arena_team_member
 
 
 Route: `/arena_team_member/{arenaTeamId}`
 
-Given the **numeric** arena_team_member.arenaTeamId {arenaTeamId} to retrieve all informations of the arena_team_member table.
+Given the **numeric** arena_team_member.arenaTeamId {arenaTeamId}, it retrieves all informations of the arena_team_member table and the players MMR (character_arena_stats.matchmakerRating).
 
+###battleground_deserters
+
+Route: `/battleground/deserters/recent/{count}`
+
+Show the most recent **count** rows of [battleground_deserters](https://trinitycore.atlassian.net/wiki/display/tc/battleground_deserters) table.
 
 
 ## TODO: More Character routes will be available soon!
