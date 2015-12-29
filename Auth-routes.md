@@ -12,9 +12,17 @@ Using **realmid** parameter to choose which realm uptime to get.
 
 Using **time** to get the string "uptime" converted into Day, Hours and Mins.
 
+## Pulse
+
+Route: `/pulse`
+
+Parameters: **days**.
+
+Get the amount of active accounts and IPs of last **days**.
+
 Example:
 
-`/uptime?realmid=1&time`
+`/pulse?days=7`
 
 
-##TODO: More Character routes will be available soon!
+##TODO: More Auth routes will be available soon!
