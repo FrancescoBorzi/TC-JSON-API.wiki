@@ -112,6 +112,21 @@ If you want to retrieve just the name of an item {id}, you can use:
 
 `/item/template/name/{id}`
 
+If you want to retrieve just the **icon** name of an item or more items {id}, you can use:
+
+`/item/template/icon/{id}`
+
+or
+
+`/item/template/icon/{id1,id2,id3,...}`
+
+Example:
+
+Get **icon** of 28773 and 28774
+
+`/item/template/icon/28773,28774`
+
+
 ### Enchantment Templates
 
 Given the **numeric** item_template.entry {id} of an item, retrieve all item enchantment template fields using:
