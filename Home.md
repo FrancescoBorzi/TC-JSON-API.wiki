@@ -1,6 +1,6 @@
 ## How to install
 
-Installation instructions are available [here](https://github.com/ShinDarth/TC-JSON-API/blob/3.3.5/INSTALL.md).
+Installation instructions are available [here](https://github.com/ShinDarth/TC-JSON-API/blob/master/INSTALL.md).
 
 ## Available routes
 
