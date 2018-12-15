@@ -73,5 +73,3 @@ Route: `/battleground/deserters/recent/{count}`
 
 Show the most recent **count** rows of [battleground_deserters](https://trinitycore.atlassian.net/wiki/display/tc/battleground_deserters) table.
 
-
-## TODO: More Character routes will be available soon!
