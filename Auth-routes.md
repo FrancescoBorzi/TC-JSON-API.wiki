@@ -24,5 +24,3 @@ Example:
 
 `/pulse?days=7`
 
-
-##TODO: More Auth routes will be available soon!
